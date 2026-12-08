@@ -1,1 +1,2 @@
 # DataDexEldenRing
+Hakan et Yoni
